@@ -1,0 +1,339 @@
+@charset "utf-8";
+
+/*全局控制*/
+body {
+	margin: 0;
+	padding: 0;
+	font-size: 12px;
+	line-height: 22px;
+	font-family: "微软雅黑", Arial;
+	-webkit-text-size-adjust: none;
+}
+
+html,
+body,
+div,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+form,
+fieldset,
+input,
+textarea,
+p,
+blockquote,
+th,
+td,
+p {
+	margin: 0;
+	padding: 0;
+}
+
+input,
+select,
+textarea {
+	font-size: 12px;
+	line-height: 16px;
+}
+
+img {
+	border: 0;
+}
+
+ul,
+li {
+	list-style-type: none;
+}
+
+a {
+	color: #333;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+.tc {
+	text-align: center;
+}
+
+.tl {
+	text-align: left;
+}
+
+.tr {
+	text-align: right;
+}
+
+.dis {
+	display: block;
+}
+
+.undis {
+	display: none;
+}
+
+.fl {
+	float: left;
+}
+
+.fr {
+	float: right;
+}
+
+.cl {
+	clear: both;
+}
+
+.fb {
+	font-weight: bold;
+}
+
+.fnb {
+	font-weight: 200;
+	margin-left: -1px;
+}
+
+.hr_1,
+.hr_10 {
+	font-size: 1px;
+	line-height: 1px;
+	clear: both;
+}
+
+.hr_1 {
+	height: 1px;
+}
+
+.hr_10 {
+	height: 10px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+	outline: none;
+}
+
+body,
+html {
+	width: 100%;
+	height: 100%;
+}
+
+/********************* 以下(结束标识)代码请在实际开发中删除 *********************/
+
+.waik {
+	width: 100%;
+	height: 100%;
+	background: #f9f8e4;
+	position: absolute;
+	top: 0;
+	left: 0;
+	transition: all 0.5s;
+	z-index: 999;
+}
+
+.jkwk {
+	width: 200px;
+	height: 300px;
+	position: relative;
+	left: calc(50% - 100px);
+	top: 40%;
+}
+
+.xkwk {
+	height: 60px;
+	line-height: 60px;
+	text-align: center;
+	font-size: 16px;
+	color: #3d3d3d;
+}
+
+.kejw {
+	width: 100px;
+	height: 100px;
+	text-align: center;
+	margin: 0 auto;
+	padding-top: 30px;
+}
+
+.kejw span {
+	width: 50px;
+	height: 50px;
+	margin: 0 auto;
+	display: block;
+
+	text-align: center;
+	animation-name: example;
+	animation-duration: 2.5s;
+	animation-iteration-count: infinite;
+	border-radius: 50%;
+	background-color: #ffc0cb;
+}
+
+@keyframes example {
+	0% {
+		background-color: #ffc0cb;
+		width: 50px;
+		height: 50px;
+		padding-top: 0;
+		margin-top: 0;
+	}
+
+	100% {
+		background-color: #ffc0cb00;
+		width: 90px;
+		height: 75px;
+		padding-top: 20px;
+		margin-top: -20px;
+	}
+}
+
+
+.kejw span a {
+	background: #ffc0cb;
+	width: 50px;
+	margin: 0 auto;
+	line-height: 18px;
+	padding: 7px 0;
+	border-radius: 25px;
+	text-align: center;
+	display: block;
+}
+
+.dabjr {
+	width: 100%;
+	height: 100%;
+	margin: 0 auto;
+	background: url(../img/bj.jpg);
+	position: relative;
+	top: 0;
+	left: 0;
+	overflow: hidden;
+}
+
+.kl {
+	position: absolute;
+	transition: all 1.5s;
+}
+
+.kl img {
+	width: 100%;
+}
+
+.sr7 {
+	width: 80%;
+	top: 3%;
+	left: -100%;
+}
+
+.sr5 {
+	width: 94%;
+	bottom: 0;
+	right: -100%;
+}
+
+.sr2 {
+	width: 80%;
+	top: 29%;
+	left: -100%;
+}
+
+.sr1 {
+	width: 30%;
+	top: 43%;
+	left: -100%;
+}
+
+.sr4 {
+	width: 30%;
+	top: 43%;
+	right: -100%;
+}
+
+.sr3 {
+	width: 0%;
+	top: 50%;
+	left: 50%;
+}
+
+.sr6 {
+	width: 0%;
+	bottom: 0%;
+	left: 50%;
+}
+
+.sr8 {
+	width: 0%;
+	min-height: 0%;
+	font-size: 0px;
+	top: 31%;
+	left: 50%;
+	background: #fff;
+	border-radius: 5px;
+	padding: 10px;
+	opacity: 0;
+}
+
+#wz8 {
+	position: relative;
+	font-size: 14px;
+	overflow: hidden;
+	color: #5fb7d9;
+	line-height: 25px;
+}
+
+#wz8::after {
+	content: "";
+	background: url("//") no-repeat;
+	background-size: 100%;
+	position: absolute;
+	width: 40px;
+	height: 40px;
+}
+
+#snow {
+	width: 100%;
+	height: 100%;
+	position: relative;
+}
+
+.flake {
+	position: absolute;
+	background: url("../img/x.png") no-repeat;
+	background-size: 100%;
+}
+
+.flake.large {
+	width: 50px;
+	height: 50px;
+	animation: fall 15.5s infinite linear;
+}
+
+.flake.small {
+	width: 60px;
+	height: 60px;
+	animation: fall 15s infinite linear;
+}
+
+@keyframes fall {
+	0% {
+		bottom: -10%;
+	}
+
+	100% {
+		bottom: 120%;
+	}
+}
